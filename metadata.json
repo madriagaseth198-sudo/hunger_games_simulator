@@ -1,0 +1,6 @@
+{
+  "name": "Hunger Games Simulator",
+  "description": "A simple Hunger Games style battle royale simulator with custom tributes, district controls, arena locations, alliances, Gamemaker events, and synthesized sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

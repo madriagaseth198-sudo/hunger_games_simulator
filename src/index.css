@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #222222;
+  --card: #f2f2f2;
+  --bd: #bbbbbb;
+  --red: #b00020;
+  --gold: #8a6a00;
+  --muted: #595959;
+  --accent: #222222;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+fieldset.hg-box,
+.hg-box {
+  border: 1px solid var(--bd);
+  background: var(--card);
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+
+fieldset.hg-box > legend {
+  font-weight: 700;
+  padding: 0 6px;
+}
+
+.hg-btn,
+.hg-input,
+.hg-select {
+  font: inherit;
+  color: var(--fg);
+  background: var(--bg);
+  border: 1px solid var(--bd);
+  padding: 4px 9px;
+  margin: 2px 3px 2px 0;
+  line-height: 1.3;
+}
+
+.hg-btn {
+  cursor: pointer;
+}
+
+.hg-btn:hover:not(:disabled) {
+  background: #e9e9e9;
+  border-color: #888888;
+}
+
+.hg-btn:focus-visible,
+.hg-input:focus-visible,
+.hg-select:focus-visible {
+  outline: 2px solid #222222;
+  outline-offset: 1px;
+}
+
+.hg-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hg-btn-primary {
+  background: #222222;
+  color: #ffffff;
+  border-color: #222222;
+  font-weight: 600;
+  padding: 6px 14px;
+}
+
+.hg-btn-primary:hover:not(:disabled) {
+  background: #3a3a3a;
+  border-color: #3a3a3a;
+}
+
+.hg-btn-danger {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.hg-btn-danger:hover:not(:disabled) {
+  background: #fcecef;
+}
+
+.hg-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 5px;
+  margin-right: 5px;
+  vertical-align: middle;
+  letter-spacing: 0.02em;
+}
+
+.hg-badge-death {
+  background: var(--red);
+}
+
+.hg-death {
+  color: var(--red);
+}
+
+.hg-gm {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.hg-muted {
+  color: var(--muted);
+}
+
+.hg-dead-img {
+  filter: grayscale(1);
+  opacity: 0.5;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
